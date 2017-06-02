@@ -1,1 +1,1 @@
-Welcome to the zblogsite wiki!
+Welcome to the zblog wiki!
